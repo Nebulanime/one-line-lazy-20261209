@@ -16,7 +16,7 @@ outsmarting the trick itself. One sentence, 93 characters, no setup wasted.
 ## Run
 
 ```sh
-python3 main.py
+node main.ts
 ```
 
 Writes the line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when set) and prints it.
